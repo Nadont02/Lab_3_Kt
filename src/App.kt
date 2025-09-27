@@ -181,7 +181,6 @@ fun main() {
 //    }
 
 
-
     //Задание 2
 //    fun main() {
 //        countVowels()
@@ -210,7 +209,22 @@ fun main() {
 //        n++
 //    }
 
-
+    //Задание 4
+//    val a = "abcdefghijklmnopqrstuvwxyz"
+//    val a1 = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+//    val n = "0123456789"
+//    val s = "!@#\$%^&*"
+//    val length = (8..16).random()
+//    var password = ""
+//    password += a.random()
+//    password += a1.random()
+//    password += n.random()
+//    password += s.random()
+//    val c = a + a1 + n + s
+//    while (password.length < length) {
+//        password += c.random()
+//    }
+//    println("Ваш новый пароль: $password")
 
 
     //Задание 5
@@ -249,4 +263,47 @@ fun main() {
 //    val dice10 = Random.nextInt(1,7)
 //
 //    println("1.$dice1, 2.$dice2, 3.$dice3, 4.$dice4, 5.$dice5, 6.$dice6, 7.$dice7, 8.$dice8, 9.$dice9, 10.$dice10")
+    //Задание 8
+
+//    val num1 = (0..5).random()
+//    val num2 = (0..5).random()
+//    val num3 = (0..5).random()
+//
+//    println("Ваши числа: $num1 $num2 $num3")
+//
+//    if (num1 == num2 && num2 == num3) {
+//        println("Джекпот!")
+//    }
+
+    //Задание 9
+//    var balance = (100..1000).random()
+//    println("У вас на счёте: $balance рублей")
+//
+//    var day = 1
+//    while (balance > 0) {
+//        val expense = (10..100).random()
+//        if (expense > balance) {
+//            println("День $day: потрачено $balance руб., осталось 0 руб.")
+//            balance = 0
+//        } else {
+//
+//            balance -= expense
+//            println("День $day: потрачено $expense руб., осталось $balance руб.")
+//        }
+//
+//        day++
+//    }
+
+    //Задание 10
+//    val days = arrayOf("Понедельник", "Вторник", "Среда", "Четверг", "Пятница", "Суббота", "Воскресенье")
+//
+//    println("Дни с температурой ниже нуля:")
+//
+//    for (i in 0..6) {
+//        val temp = (-10..10).random()
+//
+//        if (temp < 0) {
+//            println("${days[i]}: $temp°C")
+//        }
+//    }
 }
